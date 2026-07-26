@@ -21,3 +21,4 @@ If you have any questions or feedback, the best place to go are the [Github Disc
 - Sequential agent team
 - Parallel experts
 - RAG implementation
+- Pi agent self-managing swarm
